@@ -2,7 +2,7 @@
 
 ## Personal work by project day
 
-Day 0 was 9 December 2026. Days 1 and 3 each covered two phases. The ranges below describe when I worked on each phase. I did not track active hours separately.
+Day 0 was 9 December 2026. Days 1 and 3 each covered two phases. Personal effort is reported by day. The machine runtimes below are separate.
 
 | Project days | December 2026 | Main focus | Work completed |
 |---|---|---|---|
