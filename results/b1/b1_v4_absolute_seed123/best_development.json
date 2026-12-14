@@ -1,0 +1,20 @@
+{
+  "timesteps": 2002944,
+  "episodes": 32,
+  "success_rate": 0.125,
+  "collision_rate": 0.0,
+  "timeout_rate": 0.875,
+  "mean_final_error_mm": 72.01376239707058,
+  "mean_success_time_s": 4.234999999999755,
+  "mean_action_change": 0.07268090390483664,
+  "mean_torque_effort": 0.4860239019835979,
+  "mean_return": -47.3971475284516,
+  "mean_min_error_mm": 57.80955558013662,
+  "ever_within_10mm_rate": 0.375,
+  "mean_blocked_fraction": 0.0,
+  "success_rate_10s": 0.125,
+  "collision_rate_10s": 0.0,
+  "mean_final_error_mm_10s": 71.83632463833231,
+  "mean_physics_min_error_mm": 57.551933287706454,
+  "physics_ever_within_10mm_rate": 0.375
+}

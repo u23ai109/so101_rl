@@ -1,0 +1,111 @@
+{
+  "source_steps": 900096,
+  "requested_extra": 202752,
+  "seed": 900138,
+  "source_sha256": "dfc008bae122ceee614415754e6dc3ddd50218cb81e2bac73468dc2efe3939b9",
+  "bank_sha256": "45c27cbb6676b187fbd1d8eef84569bb9bb30cb372769103764f777ec6e47427",
+  "nominal_probability": 0.2,
+  "uniform_remaining": [
+    {
+      "delay_steps": 0,
+      "backlash_deg": 0.25,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 0,
+      "backlash_deg": 0.5,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 0,
+      "backlash_deg": 0.75,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 1,
+      "backlash_deg": 0.0,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 1,
+      "backlash_deg": 0.25,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 1,
+      "backlash_deg": 0.5,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 1,
+      "backlash_deg": 0.75,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 2,
+      "backlash_deg": 0.0,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 2,
+      "backlash_deg": 0.25,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 2,
+      "backlash_deg": 0.5,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 2,
+      "backlash_deg": 0.75,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 3,
+      "backlash_deg": 0.0,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 3,
+      "backlash_deg": 0.25,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 3,
+      "backlash_deg": 0.5,
+      "gain_fraction": 0.0
+    },
+    {
+      "delay_steps": 3,
+      "backlash_deg": 0.75,
+      "gain_fraction": 0.0
+    }
+  ],
+  "dev": {
+    "nominal": {
+      "delay_steps": 0,
+      "backlash_deg": 0.0,
+      "gain_fraction": 0.0
+    },
+    "medium": {
+      "delay_steps": 2,
+      "backlash_deg": 0.5,
+      "gain_fraction": 0.0
+    },
+    "high": {
+      "delay_steps": 3,
+      "backlash_deg": 0.75,
+      "gain_fraction": 0.0
+    }
+  },
+  "interval": 100000,
+  "envs": 6,
+  "learning_rate": 3e-05,
+  "rollout": 512,
+  "selection": "fixed budget matched to saved DR policy",
+  "smoothness": "mean squared change in issued velocity divided by squared rate cap",
+  "weight": 0.05,
+  "actual_extra": 202752,
+  "final_total": 1102848
+}

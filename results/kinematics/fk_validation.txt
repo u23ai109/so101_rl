@@ -1,0 +1,32 @@
+
+========== KNOWN CONFIGURATIONS ==========
+
+Joint angles (deg): [0, 0, 0, 0, 0]
+Independent FK: [3.94234500e-01 2.16348359e-04 2.26279595e-01]
+MuJoCo reference: [3.94234500e-01 2.16348359e-04 2.26279595e-01]
+Error: 0.0000000000 mm
+
+Joint angles (deg): [0, 35, 50, -90, -90]
+Independent FK: [0.33512459 0.0079126  0.07333894]
+MuJoCo reference: [0.33512459 0.0079126  0.07333894]
+Error: 0.0000000000 mm
+
+Joint angles (deg): [0, -33, 90, -30, 0]
+Independent FK: [2.49999343e-01 2.16348359e-04 3.51540389e-02]
+MuJoCo reference: [2.49999343e-01 2.16348359e-04 3.51540389e-02]
+Error: 0.0000000000 mm
+
+Joint angles (deg): [45, -30, 20, -45, 45]
+Independent FK: [ 0.19622444 -0.16533685  0.385978  ]
+MuJoCo reference: [ 0.19622444 -0.16533685  0.385978  ]
+Error: 0.0000000000 mm
+
+========== RANDOMIZED FK TEST ==========
+Samples: 1000
+Mean error: 0.0000000000 mm
+RMSE: 0.0000000000 mm
+Maximum error: 0.0000000000 mm
+Tolerance: 0.01 mm
+
+[PASS] Independent forward kinematics validation
+[PASS] Fixed-jaw TCP independent of gripper opening

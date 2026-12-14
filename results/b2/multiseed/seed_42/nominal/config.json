@@ -1,0 +1,14 @@
+{
+  "steps": 1000000,
+  "seed": 42,
+  "lr": 3e-05,
+  "exploration_std": 0.1,
+  "envs": 6,
+  "n_steps": 512,
+  "source_sha256": "c7ce6d4b97581af08913cd66223f5fa3aea02d17ec7a77ff7e8e36110d8878c7",
+  "bank_sha256": "45c27cbb6676b187fbd1d8eef84569bb9bb30cb372769103764f777ec6e47427",
+  "selection": "most completed paths, fewer collisions, lowest mean tracking error",
+  "resumed_at": 301056,
+  "continuation_seed": 301098,
+  "resume_sha256": "27876a22b3349494daebd34749a29ef21b4a4a0f59dc0821e8ba60a982d00886"
+}

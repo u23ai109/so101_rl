@@ -1,0 +1,20 @@
+{
+  "seed": 7,
+  "b1_sha256": "862b53bb47c07521c3c4c6e205b36e5e0c71d1da8c40f8fde8643205ddd356e9",
+  "bank_sha256": "45c27cbb6676b187fbd1d8eef84569bb9bb30cb372769103764f777ec6e47427",
+  "nominal_total": 1001472,
+  "restart": 301056,
+  "restart_seed": 301063,
+  "additional": 202752,
+  "workers": 6,
+  "rollout": 512,
+  "lr": 3e-05,
+  "weight": 0.05,
+  "selection": "Best nominal by completion, collisions, mean error. Fixed extra budget for DR.",
+  "nominal_step": 251904,
+  "nominal_sha256": "cd4967e8fd8ff7239c3e90752bb5f308d4fc2f5c8ad61992934ab044aac6aaa3",
+  "dr_seed": 251911,
+  "final_steps": 454656,
+  "model_sha256": "36ca271aa8d05ae27f0ea1ffafc2785e63fb2e7485bcc612ee03bab902ee21c2",
+  "wall_seconds": 569.7390770420025
+}

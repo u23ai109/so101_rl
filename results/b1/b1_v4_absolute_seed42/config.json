@@ -1,0 +1,96 @@
+{
+  "seed": 42,
+  "envs": 6,
+  "dev_count": 32,
+  "interval": 50000,
+  "n_steps": 512,
+  "batch_size": 128,
+  "n_epochs": 10,
+  "learning_rate": 0.0001,
+  "target_kl": 0.02,
+  "gamma": 0.995,
+  "gae_lambda": 0.95,
+  "clip_range": 0.2,
+  "ent_coef": 0.0,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "net_arch": {
+    "pi": [
+      128,
+      128
+    ],
+    "vf": [
+      128,
+      128
+    ]
+  },
+  "activation": "Tanh",
+  "device": "cpu",
+  "max_steps": 1000,
+  "strict_radius_m": 0.01,
+  "tolerance_stages": [
+    [
+      150000,
+      0.04
+    ],
+    [
+      300000,
+      0.03
+    ],
+    [
+      500000,
+      0.02
+    ],
+    [
+      800000,
+      0.015
+    ]
+  ],
+  "early_goal_min_radius_m": 0.05,
+  "early_goal_end": 150000,
+  "time_cost": 0.002,
+  "stability_weight": 0.01,
+  "stability_sigma_m": 0.03,
+  "stability_speed_m_s": 0.05,
+  "goal_stages": [
+    [
+      100000,
+      0.12
+    ],
+    [
+      200000,
+      0.2
+    ],
+    [
+      350000,
+      0.3
+    ],
+    [
+      500000,
+      0.45
+    ],
+    [
+      650000,
+      0.6
+    ]
+  ],
+  "goal_min_radius_m": 0.03,
+  "full_workspace_probability": 0.05,
+  "torque_initial": 0.005,
+  "torque_final": 0.02,
+  "torque_ramp_start": 250000,
+  "torque_ramp_end": 750000,
+  "blocked_weight": 0.02,
+  "variant": "b1_v4_absolute",
+  "stability_mode": "off",
+  "action_mode": "absolute",
+  "curriculum_mode": "timed",
+  "success_reward": 20.0,
+  "precision_mode": "legacy",
+  "precision_weight": 0.05,
+  "precision_scale_m": 0.05,
+  "initialization": {
+    "mode": "from_scratch",
+    "schedule_offset": 0
+  }
+}

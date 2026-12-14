@@ -1,0 +1,20 @@
+{
+  "added": 202752,
+  "total": 804864,
+  "n": 48,
+  "finished": 48,
+  "collisions": 0,
+  "approach_pct": 62.5,
+  "error_mm": 26.68416165759112,
+  "rms_mm": 27.662426563721656,
+  "peak_mm": 43.361681177704526,
+  "within10_pct": 21.01273148148148,
+  "within20_pct": 54.65277777777778,
+  "smoothness": 0.044001499463008846,
+  "nominal_mm": 25.365782120779024,
+  "medium_mm": 26.764358097907724,
+  "high_mm": 27.92234475408661,
+  "episodes": 184,
+  "nominal_episodes": 41,
+  "selected": 1
+}

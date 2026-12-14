@@ -1,0 +1,50 @@
+Shoulder=-45°, Wrist flex=-60°, Wrist roll=-90° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=-60°, Wrist roll=  0° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=-60°, Wrist roll= 90° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=-30°, Wrist roll=-90° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=-30°, Wrist roll=  0° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=-30°, Wrist roll= 90° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=  0°, Wrist roll=-90° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=  0°, Wrist roll=  0° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex=  0°, Wrist roll= 90° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex= 30°, Wrist roll=-90° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex= 30°, Wrist roll=  0° | First contact=91.33951407222149 | Max collision=True
+Shoulder=-45°, Wrist flex= 30°, Wrist roll= 90° | First contact=88.34477590591915 | Max collision=True
+Shoulder=-45°, Wrist flex= 60°, Wrist roll=-90° | First contact=82.85442260103152 | Max collision=True
+Shoulder=-45°, Wrist flex= 60°, Wrist roll=  0° | First contact=76.86494626842683 | Max collision=True
+Shoulder=-45°, Wrist flex= 60°, Wrist roll= 90° | First contact=61.392132409198055 | Max collision=True
+Shoulder=  0°, Wrist flex=-60°, Wrist roll=-90° | First contact=90.34126801678738 | Max collision=True
+Shoulder=  0°, Wrist flex=-60°, Wrist roll=  0° | First contact=90.34126801678738 | Max collision=True
+Shoulder=  0°, Wrist flex=-60°, Wrist roll= 90° | First contact=90.34126801678738 | Max collision=True
+Shoulder=  0°, Wrist flex=-30°, Wrist roll=-90° | First contact=90.34126801678738 | Max collision=True
+Shoulder=  0°, Wrist flex=-30°, Wrist roll=  0° | First contact=90.34126801678738 | Max collision=True
+Shoulder=  0°, Wrist flex=-30°, Wrist roll= 90° | First contact=90.34126801678738 | Max collision=True
+Shoulder=  0°, Wrist flex=  0°, Wrist roll=-90° | First contact=89.34302196135327 | Max collision=True
+Shoulder=  0°, Wrist flex=  0°, Wrist roll=  0° | First contact=84.85091471189975 | Max collision=True
+Shoulder=  0°, Wrist flex=  0°, Wrist roll= 90° | First contact=89.34302196135327 | Max collision=True
+Shoulder=  0°, Wrist flex= 30°, Wrist roll=-90° | First contact=78.362315351578 | Max collision=True
+Shoulder=  0°, Wrist flex= 30°, Wrist roll=  0° | First contact=72.87196204669037 | Max collision=True
+Shoulder=  0°, Wrist flex= 30°, Wrist roll= 90° | First contact=69.37810085267097 | Max collision=True
+Shoulder=  0°, Wrist flex= 60°, Wrist roll=-90° | First contact=63.88774754778334 | Max collision=True
+Shoulder=  0°, Wrist flex= 60°, Wrist roll=  0° | First contact=58.39739424289571 | Max collision=True
+Shoulder=  0°, Wrist flex= 60°, Wrist roll= 90° | First contact=45.919318549969276 | Max collision=True
+Shoulder= 45°, Wrist flex=-60°, Wrist roll=-90° | First contact=74.8684541575586 | Max collision=True
+Shoulder= 45°, Wrist flex=-60°, Wrist roll=  0° | First contact=74.8684541575586 | Max collision=True
+Shoulder= 45°, Wrist flex=-60°, Wrist roll= 90° | First contact=74.8684541575586 | Max collision=True
+Shoulder= 45°, Wrist flex=-30°, Wrist roll=-90° | First contact=74.8684541575586 | Max collision=True
+Shoulder= 45°, Wrist flex=-30°, Wrist roll=  0° | First contact=74.8684541575586 | Max collision=True
+Shoulder= 45°, Wrist flex=-30°, Wrist roll= 90° | First contact=74.8684541575586 | Max collision=True
+Shoulder= 45°, Wrist flex=  0°, Wrist roll=-90° | First contact=69.87722388038803 | Max collision=True
+Shoulder= 45°, Wrist flex=  0°, Wrist roll=  0° | First contact=69.87722388038803 | Max collision=True
+Shoulder= 45°, Wrist flex=  0°, Wrist roll= 90° | First contact=69.87722388038803 | Max collision=True
+Shoulder= 45°, Wrist flex= 30°, Wrist roll=-90° | First contact=62.39037846463217 | Max collision=True
+Shoulder= 45°, Wrist flex= 30°, Wrist roll=  0° | First contact=61.89125543691511 | Max collision=True
+Shoulder= 45°, Wrist flex= 30°, Wrist roll= 90° | First contact=62.39037846463217 | Max collision=True
+Shoulder= 45°, Wrist flex= 60°, Wrist roll=-90° | First contact=49.91230277170573 | Max collision=True
+Shoulder= 45°, Wrist flex= 60°, Wrist roll=  0° | First contact=41.92633432823282 | Max collision=True
+Shoulder= 45°, Wrist flex= 60°, Wrist roll= 90° | First contact=28.949135607589326 | Max collision=True
+
+========== SUMMARY ==========
+Configurations tested: 45
+Collision-free at maximum elbow angle: 0
+Collision-free throughout sampled elbow sweep: 0

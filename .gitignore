@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.pytest_cache/
+*.tmp
+*.log
+tensorboard/
+results/evaluation/smoke/
+results/evaluation/episodes/
+results/evaluation/*_summary.json
+results/evaluation/b1/episodes_*.csv
+results/workspace/workspace_audit.npz
+results/sanity/joint_sweep.csv

@@ -1,0 +1,37 @@
+
+========== KINEMATIC PARAMETERS ==========
+
+Joint: shoulder_pan
+Axis: [ 0.  0. -1.]
+Anchor (m): [0.0388353 0.        0.0624   ]
+Reference angle: 0.0
+Limits (deg): [-109.99987526  109.99987526]
+
+Joint: shoulder_lift
+Axis: [0. 1. 0.]
+Anchor (m): [ 0.0692345 -0.0182778  0.1166   ]
+Reference angle: 0.0
+Limits (deg): [-100.00000275  100.00000275]
+
+Joint: elbow_flex
+Axis: [0. 1. 0.]
+Anchor (m): [ 0.0972345 -0.0182778  0.22917  ]
+Reference angle: 0.0
+Limits (deg): [-96.82986738  96.82986738]
+
+Joint: wrist_flex
+Axis: [0. 1. 0.]
+Anchor (m): [ 0.2321345 -0.0182778  0.23437  ]
+Reference angle: 0.0
+Limits (deg): [-95.00001207  95.00001207]
+
+Joint: wrist_roll
+Axis: [-1. -0.  0.]
+Anchor (m): [ 2.932345e-01 -1.778000e-04  2.343700e-01]
+Reference angle: 0.0
+Limits (deg): [-157.21086992  162.78912972]
+
+Reference TCP (base frame): [3.94234500e-01 2.16348359e-04 2.26279595e-01]
+Reference TCP (world frame): [3.94234500e-01 2.16348359e-04 2.26279595e-01]
+
+Parameters exported to: assets/so101/kinematics.json

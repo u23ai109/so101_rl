@@ -1,0 +1,151 @@
+
+========== MODEL INFORMATION ==========
+MuJoCo version: 3.6.0
+Bodies: 9
+Joints: 6
+Actuators: 6
+Geometries: 51
+Position dimensions: 6
+Velocity dimensions: 6
+Physics timestep: 0.005
+Physics frequency: 200.0
+Gravity: [ 0.    0.   -9.81]
+
+========== JOINT INFORMATION ==========
+
+Joint 0: shoulder_pan
+  Range (deg): [-109.99987526  109.99987526]
+  Damping: 0.6
+  Friction loss: 0.052
+  Armature: 0.028
+
+Joint 1: shoulder_lift
+  Range (deg): [-100.00000275  100.00000275]
+  Damping: 0.6
+  Friction loss: 0.052
+  Armature: 0.028
+
+Joint 2: elbow_flex
+  Range (deg): [-96.82986738  96.82986738]
+  Damping: 0.6
+  Friction loss: 0.052
+  Armature: 0.028
+
+Joint 3: wrist_flex
+  Range (deg): [-95.00001207  95.00001207]
+  Damping: 0.6
+  Friction loss: 0.052
+  Armature: 0.028
+
+Joint 4: wrist_roll
+  Range (deg): [-157.21086992  162.78912972]
+  Damping: 0.6
+  Friction loss: 0.052
+  Armature: 0.028
+
+Joint 5: gripper
+  Range (deg): [-10.00000429  99.99999702]
+  Damping: 0.6
+  Friction loss: 0.052
+  Armature: 0.028
+
+========== ACTUATOR INFORMATION ==========
+
+Actuator 0: shoulder_pan
+  Control range (rad): [-1.91986  1.91986]
+  Force range: [-2.94  2.94]
+  Force limited: 1
+  Gear ratio: 1.0
+  Gain parameters: [998.22   0.     0.  ]
+  Bias parameters: [   0.    -998.22    -2.731]
+
+Actuator 1: shoulder_lift
+  Control range (rad): [-1.74533  1.74533]
+  Force range: [-2.94  2.94]
+  Force limited: 1
+  Gear ratio: 1.0
+  Gain parameters: [998.22   0.     0.  ]
+  Bias parameters: [   0.    -998.22    -2.731]
+
+Actuator 2: elbow_flex
+  Control range (rad): [-1.69  1.69]
+  Force range: [-2.94  2.94]
+  Force limited: 1
+  Gear ratio: 1.0
+  Gain parameters: [998.22   0.     0.  ]
+  Bias parameters: [   0.    -998.22    -2.731]
+
+Actuator 3: wrist_flex
+  Control range (rad): [-1.65806  1.65806]
+  Force range: [-2.94  2.94]
+  Force limited: 1
+  Gear ratio: 1.0
+  Gain parameters: [998.22   0.     0.  ]
+  Bias parameters: [   0.    -998.22    -2.731]
+
+Actuator 4: wrist_roll
+  Control range (rad): [-2.74385  2.84121]
+  Force range: [-2.94  2.94]
+  Force limited: 1
+  Gear ratio: 1.0
+  Gain parameters: [998.22   0.     0.  ]
+  Bias parameters: [   0.    -998.22    -2.731]
+
+Actuator 5: gripper
+  Control range (rad): [-0.17453  1.74533]
+  Force range: [-2.94  2.94]
+  Force limited: 1
+  Gear ratio: 1.0
+  Gain parameters: [998.22   0.     0.  ]
+  Bias parameters: [   0.    -998.22    -2.731]
+
+========== BODY MASSES ==========
+base: 0.1470 kg
+shoulder: 0.1000 kg
+upper_arm: 0.1030 kg
+lower_arm: 0.1040 kg
+wrist: 0.0790 kg
+gripper: 0.0870 kg
+camera_mount: 0.0134 kg
+moving_jaw_so101_v1: 0.0120 kg
+Total mass: 0.64545 kg
+
+========== SITES ==========
+baseframe: [0. 0. 0.]
+gripperframe: [ 0.3913615  -0.00097947  0.24634518]
+
+========== COLLISION GEOMETRIES ==========
+ID=0, Name=floor, Body=world, Type=mjGEOM_PLANE
+ID=6, Name=None, Body=shoulder, Type=mjGEOM_BOX
+ID=8, Name=None, Body=shoulder, Type=mjGEOM_BOX
+ID=11, Name=None, Body=upper_arm, Type=mjGEOM_BOX
+ID=13, Name=None, Body=upper_arm, Type=mjGEOM_BOX
+ID=15, Name=None, Body=lower_arm, Type=mjGEOM_BOX
+ID=17, Name=None, Body=lower_arm, Type=mjGEOM_BOX
+ID=20, Name=None, Body=wrist, Type=mjGEOM_BOX
+ID=22, Name=None, Body=wrist, Type=mjGEOM_BOX
+ID=25, Name=None, Body=gripper, Type=mjGEOM_BOX
+ID=26, Name=fixed_jaw_box1, Body=gripper, Type=mjGEOM_BOX
+ID=27, Name=fixed_jaw_box2, Body=gripper, Type=mjGEOM_BOX
+ID=28, Name=fixed_jaw_sph_tip1, Body=gripper, Type=mjGEOM_SPHERE
+ID=29, Name=fixed_jaw_sph_tip2, Body=gripper, Type=mjGEOM_SPHERE
+ID=30, Name=fixed_jaw_sph_tip3, Body=gripper, Type=mjGEOM_SPHERE
+ID=31, Name=None, Body=gripper, Type=mjGEOM_MESH
+ID=32, Name=fixed_jaw_box3, Body=gripper, Type=mjGEOM_CAPSULE
+ID=33, Name=fixed_jaw_box4, Body=gripper, Type=mjGEOM_BOX
+ID=34, Name=fixed_jaw_box5, Body=gripper, Type=mjGEOM_BOX
+ID=35, Name=fixed_jaw_box6, Body=gripper, Type=mjGEOM_BOX
+ID=36, Name=fixed_jaw_box7, Body=gripper, Type=mjGEOM_BOX
+ID=40, Name=camera_box1, Body=camera_mount, Type=mjGEOM_BOX
+ID=41, Name=camera_box2, Body=camera_mount, Type=mjGEOM_BOX
+ID=43, Name=None, Body=moving_jaw_so101_v1, Type=mjGEOM_MESH
+ID=44, Name=None, Body=moving_jaw_so101_v1, Type=mjGEOM_MESH
+ID=45, Name=moving_jaw_box1, Body=moving_jaw_so101_v1, Type=mjGEOM_BOX
+ID=46, Name=moving_jaw_sph_tip1, Body=moving_jaw_so101_v1, Type=mjGEOM_SPHERE
+ID=47, Name=moving_jaw_sph_tip2, Body=moving_jaw_so101_v1, Type=mjGEOM_SPHERE
+ID=48, Name=moving_jaw_sph_tip3, Body=moving_jaw_so101_v1, Type=mjGEOM_SPHERE
+ID=49, Name=moving_jaw_box2, Body=moving_jaw_so101_v1, Type=mjGEOM_BOX
+ID=50, Name=moving_jaw_box3, Body=moving_jaw_so101_v1, Type=mjGEOM_BOX
+
+Initial contacts: 0
+Initial joint positions: [0. 0. 0. 0. 0. 0.]

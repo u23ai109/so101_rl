@@ -1,0 +1,18 @@
+{
+  "seed": 7,
+  "bank_sha256": "45c27cbb6676b187fbd1d8eef84569bb9bb30cb372769103764f777ec6e47427",
+  "additional": 202752,
+  "workers": 6,
+  "rollout": 512,
+  "lr": 3e-05,
+  "weight": 0.05,
+  "randomized_sha256": "36ca271aa8d05ae27f0ea1ffafc2785e63fb2e7485bcc612ee03bab902ee21c2",
+  "nominal_step": 251904,
+  "nominal_sha256": "cd4967e8fd8ff7239c3e90752bb5f308d4fc2f5c8ad61992934ab044aac6aaa3",
+  "dr_seed": 251911,
+  "randomize": false,
+  "nominal_probability": 1.0,
+  "final_steps": 454656,
+  "model_sha256": "ee3e9c0424c020ec67a380c8e406f0a147ea0efd363b3d9a7192b3376513c718",
+  "wall_seconds": 101.16580162500031
+}

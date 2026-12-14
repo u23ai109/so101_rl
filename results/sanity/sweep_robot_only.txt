@@ -1,0 +1,62 @@
+
+Testing shoulder_pan
+Initial contacts: 0
+  minimum: target=-110.00°, actual=-110.00°, endpoint error=0.000°
+  maximum: target=110.00°, actual=110.00°, endpoint error=0.000°
+  home: target=0.00°, actual=0.00°, endpoint error=0.000°
+  Mean tracking error: 0.1908°
+  Maximum tracking error: 0.4218°
+  Contact steps: 0/630
+  Torque saturation: 75.71%
+
+Testing shoulder_lift
+Initial contacts: 0
+  minimum: target=-100.00°, actual=-100.01°, endpoint error=0.015°
+  maximum: target=100.00°, actual=100.01°, endpoint error=0.009°
+  home: target=0.00°, actual=0.03°, endpoint error=0.033°
+  Mean tracking error: 0.1914°
+  Maximum tracking error: 0.4027°
+  Contact steps: 0/589
+  Torque saturation: 74.02%
+
+Testing elbow_flex
+Initial contacts: 0
+  minimum: target=-96.83°, actual=-96.83°, endpoint error=0.002°
+  maximum: target=96.83°, actual=84.91°, endpoint error=11.924°
+  home: target=0.00°, actual=0.03°, endpoint error=0.028°
+  Mean tracking error: 3.9510°
+  Maximum tracking error: 43.9100°
+  Contact steps: 125/574
+  Torque saturation: 81.71%
+
+Testing wrist_flex
+Initial contacts: 0
+  minimum: target=-95.00°, actual=-95.00°, endpoint error=0.001°
+  maximum: target=95.00°, actual=95.00°, endpoint error=0.001°
+  home: target=0.00°, actual=0.01°, endpoint error=0.007°
+  Mean tracking error: 0.1654°
+  Maximum tracking error: 0.4064°
+  Contact steps: 0/566
+  Torque saturation: 73.50%
+
+Testing wrist_roll
+Initial contacts: 0
+  minimum: target=-157.21°, actual=-157.21°, endpoint error=0.000°
+  maximum: target=162.79°, actual=162.79°, endpoint error=0.000°
+  home: target=0.00°, actual=0.00°, endpoint error=0.000°
+  Mean tracking error: 0.1841°
+  Maximum tracking error: 0.3891°
+  Contact steps: 0/850
+  Torque saturation: 82.35%
+
+Testing gripper
+Initial contacts: 0
+  minimum: target=-10.00°, actual=-10.00°, endpoint error=0.000°
+  maximum: target=100.00°, actual=100.00°, endpoint error=0.000°
+  home: target=0.00°, actual=-0.00°, endpoint error=0.000°
+  Mean tracking error: 0.1380°
+  Maximum tracking error: 0.3886°
+  Contact steps: 0/391
+  Torque saturation: 61.64%
+
+Joint sweep saved to results/sanity/sweep_robot_only.csv
