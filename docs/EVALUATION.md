@@ -85,6 +85,6 @@ The absolute-target controller bounds each command increment to 0.008 rad per 20
 
 ![Seed 7 figure-eight tracking over two seconds](../results/evaluation/jitter/B2_jitter.png)
 
-The plotted interval is the quarter-speed close-up in the B2 demo. The figure-eight distance totals cover all three tracking loops at 50 Hz, excluding the approach. The [measured values](../results/evaluation/jitter/B2_jitter.csv) come from the recorded demonstration. This separate visualization does not enter the headline evaluation.
+The plot shows seconds 5–7 of the smaller figure eight on path 81 from an earlier replay. The [current B2 demo](../videos/B2.mp4) uses the larger figure eight on path 133 for its quarter-speed close-up. The [measured distances](../results/evaluation/jitter/B2_jitter.csv) for path 81 cover all three tracking loops at 50 Hz, excluding the approach.
 
 **B1 cross-check.** Strict hold success was 7.07 ± 3.38% with fixed speed and 42.87 ± 18.33% with adaptive speed. Adaptive final position error averaged 53.46 ± 15.86 mm. The adaptive result includes the difficult seed 123.

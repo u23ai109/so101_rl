@@ -19,6 +19,34 @@ For a quick installation check, `python eval.py --smoke` runs one episode in eac
 
 To replay only the [controlled domain randomization experiment](docs/B2.md#controlled-domain-randomization-ablation), run `python eval.py --task ablation`. This tests six matched endpoint policies across 4,800 episodes and writes the comparison to `results/evaluation/ablation/`.
 
+## Run inference with the best checkpoints
+
+| Checkpoint | Selection from the three evaluated seeds |
+|---|---|
+| [best_b1.zip](best_b1.zip) | V4 seed 42, highest strict hold success with adaptive speed (299/500, 59.8%) |
+| [best_b2.zip](best_b2.zip) | Randomized tracking seed 7, lowest mean error under nominal and high combined stress (7.86 mm and 12.62 mm) |
+
+From the repository root, run one deterministic MuJoCo episode with each checkpoint. Each command opens the animation at real-time speed and prints the outcome when it finishes.
+
+```sh
+python infer.py b1 --checkpoint best_b1.zip
+python infer.py b2 --checkpoint best_b2.zip
+```
+
+These files are the default checkpoints, so `--checkpoint` is optional. B1 uses adaptive speed and defaults to target 26. B2 uses nominal servos and defaults to path 68. Use `--index` for another held-out B1 target (0–499) or B2 path (0–199). Use `--stress high` with B2 to replay the high combined delay, backlash and gain mismatch condition.
+
+On macOS, the script automatically starts MuJoCo's `mjpython` launcher from the activated environment. You can also run `mjpython infer.py b1` or `mjpython infer.py b2` directly. Add `--headless` for a fast rollout that prints statistics without opening a window. The `eval.py` commands above reproduce the complete three-seed results.
+
+For B2, choose the shape with these commands. Both open the live animation using `best_b2.zip`.
+
+```sh
+# Circle, path 68 (the default)
+python infer.py b2
+
+# Larger figure eight, path 133 (100 × 50 mm)
+python infer.py b2 --index 133
+```
+
 ## Results and evidence
 
 | Task | Three-seed result | Details |
@@ -71,7 +99,7 @@ B1 trains absolute position targets at fixed speed. Evaluation compares fixed an
 
 ## Contributions and attribution
 
-ChatGPT and OpenAI Codex assisted with experiment planning, simulation and PPO code, evaluation scripts, local training runs, diagnostic analysis, figure and video preparation, documentation and packaging. The report distinguishes measured simulation outcomes from hypotheses about failures and hardware.
+ChatGPT and OpenAI Codex assisted with code updates, diagnostic analysis and documentation. The report distinguishes measured simulation outcomes from hypotheses about failures and hardware.
 
 
 The [upstream SO-101 model](assets/so101/README.md) and its [license](assets/so101/LICENSE) are included. See [Part A](docs/PART_A.md) for the simulator changes.
